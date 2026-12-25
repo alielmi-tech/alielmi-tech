@@ -3,7 +3,7 @@
 **Technical Support Engineer | Cisco CCNA | CompTIA A+**  
 United Kingdom
 
-Technical Support Engineer with over two years of commercial IT experience and a technical focus on enterprise networking and infrastructure.
+Technical Support Engineer with over two years of commercial technical support experience and a technical focus on enterprise networking and infrastructure.
 
 This portfolio presents selected engineering projects, with an emphasis on reliable infrastructure, sound technical design and structured problem-solving.
 
